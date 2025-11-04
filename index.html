@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo-list</title>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+
+
+  </head>
+
+  <body>
+  <div>
+    <!-- start center-->
+    <div id="center-div">
+      <!-- start task list-->
+      <div id="task_list" style="margin-top: 130px;">
+        <!-- start task list header-->
+        <div id="task_list_header">
+          <!--to place the h1 and button in same line we ude display inline-->
+          <h1 style="display: inline;">My Tasks</h1>
+          <button id="add-btn" class="circel">
+            <i class='bxr  bx-plus'></i> 
+          </button>
+        </div>
+        <!-- end task list header--> 
+
+        <!-- start tasks-->
+        <div id="tasks" style="padding:10px;">
+        
+          <!--start task-->
+          <div class="task">
+            <!--start task Info-->
+            <div style="width:70%;">
+              <h2 style="font-size: 18px;">Reading book</h2>
+              <div>
+                <span>2025/10/25</span>
+              </div>
+            </div>
+            <!--end task Info-->
+
+            <!--start task Actions-->
+            <div id="task_action" style="width:30%;">
+               <button class="circel" style="background-color: rgb(49, 213, 49);">
+                <span>delete</span>
+                <i class='bxr  bx-check'></i> 
+              </button>
+              
+               <button class="circel" style="background-color: rgb(51, 119, 214);">
+                <i class='bxr  bx-edit-alt'></i> 
+              </button>
+
+              <button class="circel" style="background-color: rgb(227, 38, 38);">
+                <i class='bxr  bx-trash'></i> 
+              </button>
+            </div>
+            <!--end task Actions--> 
+
+          </div>
+          <!--end task-->
+
+        </div>
+        <!-- end taskes-->
+
+      </div>
+      <!-- end task list-->
+
+    </div>
+     <!-- end center div-->
+  </div>
+
+<script src="main.js"></script>
+
+  </body><script></script>
+
+</html>
